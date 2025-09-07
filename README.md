@@ -1,3 +1,5 @@
 "This is the description of my repo"
 "Modification in main branch."
+"Objective: Practice creating branches for feature development, merging branches, and resolving merge conflict to stimulate a common workflow on Git and GitHub."
+"Modification in main branch."
 "Modification in feature-greeting branch."
